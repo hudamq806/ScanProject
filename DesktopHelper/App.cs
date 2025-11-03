@@ -18,10 +18,10 @@ namespace DesktopHelper
                 // إنشاء ScanService
                 _scanService = new ScanService();
 
-                // بدء الاستماع لطلبات API البعيد
+                // بدء الاستماع لطلبات API البعيد في Task
                 Task.Run(() => _scanService.StartListening());
 
-                // التطبيق سيبقى يعمل في الخلفية بدون نافذة
+                Console.WriteLine("✅ DesktopHelper يعمل الآن في الخلفية...");
             }
             catch (Exception ex)
             {

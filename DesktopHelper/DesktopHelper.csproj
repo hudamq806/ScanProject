@@ -12,4 +12,8 @@
     <ProjectReference Include="..\ScanProject\ScanProject.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <PackageReference Include="NTwain" Version="3.7.5" />
+  </ItemGroup>
+
 </Project>
